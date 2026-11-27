@@ -1,0 +1,75 @@
+1
+00:00:03,214 --> 00:00:06,997
+Holiday storefront banners are often typed a month early and
+
+2
+00:00:06,997 --> 00:00:11,284
+forgotten while carrier blackouts and full docks quietly break them.
+
+3
+00:00:11,734 --> 00:00:14,871
+Cutoff Clock draws every carrier lane as
+
+4
+00:00:14,871 --> 00:00:18,164
+a concentric ring on an astronomical dial.
+
+5
+00:00:18,614 --> 00:00:22,647
+Bright arcs cover the days an order can still ship, radial
+
+6
+00:00:22,647 --> 00:00:27,584
+bars show daily dock capacity, and dark notches mark carrier blackouts.
+
+7
+00:00:28,700 --> 00:00:33,420
+Switch to the Capacity lens to spot which lanes hit ninety-five percent booked.
+
+8
+00:00:33,870 --> 00:00:37,915
+When a lane fills up on its nominal last ship day, the ring draws
+
+9
+00:00:37,915 --> 00:00:43,080
+a dashed warning bridge showing both the full day and the earlier effective cutoff.
+
+10
+00:00:43,883 --> 00:00:48,703
+Today ranks drifted banners, pending extensions, and full capacity days.
+
+11
+00:00:49,153 --> 00:00:55,083
+Metro Overnight Air has drifted ninety minutes past its recomputed cutoff, so clicking
+
+12
+00:00:55,083 --> 00:00:59,703
+it focuses the ring and shows both DC time and customer-local time.
+
+13
+00:01:00,510 --> 00:01:04,162
+Switch View as to Manager and routine lanes step back
+
+14
+00:01:04,162 --> 00:01:08,020
+so only drifted banners and pending approvals stand out.
+
+15
+00:01:08,827 --> 00:01:11,291
+In Chime, you can never promise a
+
+16
+00:01:11,291 --> 00:01:14,427
+date later than the computed p90 evidence.
+
+17
+00:01:14,877 --> 00:01:19,688
+A promise dated after p90 is refused immediately with the true p90
+
+18
+00:01:19,688 --> 00:01:25,447
+cutoff shown, while valid updates publish cleanly or route to manager approval.
+
+19
+00:01:26,258 --> 00:01:33,188
+Cutoff Clock: evidence-based shipping windows, capacity-shifted cutoffs, and zero silent banner drift.
